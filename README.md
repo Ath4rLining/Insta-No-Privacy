@@ -1,25 +1,3 @@
-<div align="center" >
-<a target="blank" >
-</a>
-</div>
-<div align="center" >
-<h1>TikTok Live Rust</h1>
-
-❤️❤️🎁 _Connect to TikTok live in 3 lines_ 🎁❤️❤️
-
-<div align="center" >
-
-<a href="https://crates.io/crates/tiktoklive" target="blank" >
-<img src="https://img.shields.io/crates/v/tiktoklive.svg" >
-</a>
-
-<a href="https://discord.gg/e2XwPNTBBr" target="blank" >
-<img src="https://img.shields.io/discord/977648006063091742.svg?color=7289da&logo=discord&style=flat-square" >
-</a>
-
-</div>
-</div>
-
 # Introduction
 
 A Rust library. Use it to receive live stream events such as comments and gifts in realtime from [TikTok LIVE](https://www.tiktok.com/live) No credentials are required.
